@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>施婉君 | 個人介紹</title>
+  <meta name="description" content="施婉君（24歲）個人介紹：跨文化學習歷程、中山工商與大學升學、馬士基與遠雄自貿港實習、全聯工讀及丙級證照。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182134;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --border: rgba(148, 163, 184, 0.16);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      --radius: 16px;
+    }
+
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --accent-2: #4f46e5;
+      --border: rgba(15, 23, 42, 0.12);
+      --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-icon, .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn:hover, .btn-icon:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      border: none;
+      padding: 11px 20px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px color-mix(in srgb, var(--accent) 30%, transparent);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.95;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      padding: 11px 20px;
+      font-size: 0.94rem;
+      border-radius: 12px;
+    }
+
+    .hero {
+      padding: 76px 0 56px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--accent) 24%, transparent), transparent 70%);
+      pointer-events: none;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.2;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 660px;
+      margin-bottom: 28px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    section {
+      padding: 44px 0;
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .timeline-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .timeline-role {
+      font-weight: 600;
+      font-size: 1.02rem;
+    }
+
+    .timeline-period {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .timeline-org {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 0 48px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--text);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 100;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-card {
+        padding: 28px 22px;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span data-i18n="brandName">施婉君</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about" data-i18n="navAbout">關於我</a>
+        <a href="#experience" data-i18n="navExperience">實習與工讀</a>
+        <a href="#certifications" data-i18n="navCerts">證照與技能</a>
+        <a href="#education" data-i18n="navEducation">學歷</a>
+        <a href="#contact" data-i18n="navContact">聯絡</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn-icon" id="langBtn" type="button" aria-label="Switch language">EN</button>
+        <button class="btn-icon" id="themeBtn" type="button" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" id="about">
+      <div class="hero-card">
+        <div class="badge" data-i18n="badge">✦ 24歲 · 來台三年 · 剛升上大學</div>
+        <h1 data-i18n="heroTitle">你好，我是施婉君。<br />在跨文化適應與實務歷練中穩步前行。</h1>
+        <p data-i18n="heroDesc">
+          來台灣三年後，我在中山工商打下實務基礎並順利考上大學。累積了馬士基（Maersk）與遠雄自貿港實習、全聯門市工讀經驗，並取得電腦丙級與門市服務丙級證照，具備跨團隊溝通、現場應變與數位文書能力。
+        </p>
+        <div class="hero-cta">
+          <a href="#experience" class="btn btn-primary" data-i18n="ctaExp">查看實習與工讀</a>
+          <a href="#contact" class="btn btn-secondary" data-i18n="ctaContact">與我聯繫</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2 class="section-title" data-i18n="expTitle">實習與工讀經歷</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <span class="timeline-role" data-i18n="exp1Role">實習生 · 航運與物流實務</span>
+            <span class="timeline-period" data-i18n="exp1Period">企業實習</span>
+          </div>
+          <div class="timeline-org" data-i18n="exp1Org">馬士基（Maersk）</div>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="exp1Desc">
+            在國際航運物流環境中學習跨部門協作、流程細節與資訊核對，培養高度責任感與解決問題的耐心。
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <span class="timeline-role" data-i18n="exp2Role">實習生 · 自由貿易港區作業</span>
+            <span class="timeline-period" data-i18n="exp2Period">企業實習</span>
+          </div>
+          <div class="timeline-org" data-i18n="exp2Org">遠雄自由貿易港區</div>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="exp2Desc">
+            接觸航空貨運與自貿港區運作節奏，熟悉標準作業程序（SOP）與現場協調溝通。
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <span class="timeline-role" data-i18n="exp3Role">門市工讀 · 第一線服務與營運</span>
+            <span class="timeline-period" data-i18n="exp3Period">工讀經歷</span>
+          </div>
+          <div class="timeline-org" data-i18n="exp3Org">全聯福利中心</div>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="exp3Desc">
+            負責顧客服務、結帳作業、補貨陳列與門市環境維持，在忙碌時段保持冷靜與高效率。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Skills -->
+    <section id="certifications">
+      <h2 class="section-title" data-i18n="certTitle">證照與核心能力</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-i18n="cert1Title">電腦丙級技術士</h3>
+          <p data-i18n="cert1Desc">具備基礎電腦操作、文書處理、試算表與資訊應用能力，能穩定處理日常數位工作。</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tagCert">國家技術士證照</span>
+            <span class="tag">Office / 資訊應用</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="cert2Title">門市服務丙級技術士</h3>
+          <p data-i18n="cert2Desc">掌握門市營運規範、商品管理、顧客應對與服務禮儀，搭配全聯工讀經驗實戰力扎實。</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tagCert">國家技術士證照</span>
+            <span class="tag">門市營運與服務</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2 class="section-title" data-i18n="eduTitle">求學歷程</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-i18n="edu1Title">大學階段（剛錄取 / 就讀中）</h3>
+          <p data-i18n="edu1Desc">在累積實習與工讀經驗後順利考上大學，持續拓展專業知識與跨領域視野。</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tagNow">目前階段</span>
+            <span class="tag" data-i18n="tagGrowth">持續進修</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="edu2Title">中山工商</h3>
+          <p data-i18n="edu2Desc">來台灣三年期間於中山工商求學，適應新環境與語言文化，並完成多項實務訓練與證照檢定。</p>
+          <div class="tags">
+            <span class="tag" data-i18n="tag3Yrs">來台三年</span>
+            <span class="tag" data-i18n="tagAdapt">跨文化適應</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2 class="section-title" data-i18n="contactTitle">聯絡方式</h2>
+      <div class="contact-box">
+        <div>
+          <h3 style="font-size: 1.15rem; margin-bottom: 6px;" data-i18n="contactHeading">歡迎與我聯繫交流或洽談合作</h3>
+          <p style="color: var(--muted); font-size: 0.94rem;">Email: <span id="emailText">shih.wanchun@example.com</span></p>
+        </div>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyEmailBtn" type="button" data-i18n="copyEmail">複製 Email</button>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> <span data-i18n="footerName">施婉君</span>. Built with HTML, CSS & JS.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">已複製 Email 到剪貼簿</div>
+
+  <script>
+    const i18n = {
+      "zh-Hant": {
+        brandName: "施婉君",
+        footerName: "施婉君",
+        navAbout: "關於我",
+        navExperience: "實習與工讀",
+        navCerts: "證照與技能",
+        navEducation: "學歷",
+        navContact: "聯絡",
+        badge: "✦ 24歲 · 來台三年 · 剛升上大學",
+        heroTitle: "你好，我是施婉君。<br />在跨文化適應與實務歷練中穩步前行。",
+        heroDesc: "來台灣三年後，我在中山工商打下實務基礎並順利考上大學。累積了馬士基（Maersk）與遠雄自貿港實習、全聯門市工讀經驗，並取得電腦丙級與門市服務丙級證照，具備跨團隊溝通、現場應變與數位文書能力。",
+        ctaExp: "查看實習與工讀",
+        ctaContact: "與我聯繫",
+        expTitle: "實習與工讀經歷",
+        exp1Role: "實習生 · 航運與物流實務",
+        exp1Period: "企業實習",
+        exp1Org: "馬士基（Maersk）",
+        exp1Desc: "在國際航運物流環境中學習跨部門協作、流程細節與資訊核對，培養高度責任感與解決問題的耐心。",
+        exp2Role: "實習生 · 自由貿易港區作業",
+        exp2Period: "企業實習",
+        exp2Org: "遠雄自由貿易港區",
+        exp2Desc: "接觸航空貨運與自貿港區運作節奏，熟悉標準作業程序（SOP）與現場協調溝通。",
+        exp3Role: "門市工讀 · 第一線服務與營運",
+        exp3Period: "工讀經歷",
+        exp3Org: "全聯福利中心",
+        exp3Desc: "負責顧客服務、結帳作業、補貨陳列與門市環境維持，在忙碌時段保持冷靜與高效率。",
+        certTitle: "證照與核心能力",
+        cert1Title: "電腦丙級技術士",
+        cert1Desc: "具備基礎電腦操作、文書處理、試算表與資訊應用能力，能穩定處理日常數位工作。",
+        cert2Title: "門市服務丙級技術士",
+        cert2Desc: "掌握門市營運規範、商品管理、顧客應對與服務禮儀，搭配全聯工讀經驗實戰力扎實。",
+        tagCert: "國家技術士證照",
+        eduTitle: "求學歷程",
+        edu1Title: "大學階段（剛錄取 / 就讀中）",
+        edu1Desc: "在累積實習與工讀經驗後順利考上大學，持續拓展專業知識與跨領域視野。",
+        edu2Title: "中山工商",
+        edu2Desc: "來台灣三年期間於中山工商求學，適應新環境與語言文化，並完成多項實務訓練與證照檢定。",
+        tagNow: "目前階段",
+        tagGrowth: "持續進修",
+        tag3Yrs: "來台三年",
+        tagAdapt: "跨文化適應",
+        contactTitle: "聯絡方式",
+        contactHeading: "歡迎與我聯繫交流或洽談合作",
+        copyEmail: "複製 Email",
+        copiedToast: "已複製 Email 到剪貼簿",
+        langBtn: "EN"
+      },
+      "en": {
+        brandName: "Wan-Chun Shih",
+        footerName: "Wan-Chun Shih",
+        navAbout: "About",
+        navExperience: "Experience",
+        navCerts: "Certifications",
+        navEducation: "Education",
+        navContact: "Contact",
+        badge: "✦ Age 24 · 3 Years in Taiwan · Newly Admitted to University",
+        heroTitle: "Hi, I'm Wan-Chun Shih.<br />Growing through cross-cultural adaptation and hands-on experience.",
+        heroDesc: "After three years in Taiwan—studying at Chung Shan Industrial & Commercial School and recently entering university—I have gained internship experience at Maersk and Farglory Free Trade Zone, part-time retail experience at PX Mart, and Level C certifications in Computer Skills and Retail Service.",
+        ctaExp: "View Experience",
+        ctaContact: "Get in Touch",
+        expTitle: "Internships & Part-Time Work",
+        exp1Role: "Intern · Shipping & Logistics Operations",
+        exp1Period: "Internship",
+        exp1Org: "Maersk",
+        exp1Desc: "Learned cross-team coordination, process accuracy, and information verification in global maritime logistics.",
+        exp2Role: "Intern · Free Trade Zone Operations",
+        exp2Period: "Internship",
+        exp2Org: "Farglory Free Trade Zone",
+        exp2Desc: "Experienced air cargo and free trade zone workflows, SOP execution, and on-site coordination.",
+        exp3Role: "Part-Time Associate · Store Service & Operations",
+        exp3Period: "Part-Time",
+        exp3Org: "PX Mart",
+        exp3Desc: "Handled customer service, checkout, restocking, and store upkeep while staying calm during peak hours.",
+        certTitle: "Certifications & Strengths",
+        cert1Title: "Level C Technician: Computer Skills",
+        cert1Desc: "Solid foundation in computer operations, word processing, spreadsheets, and everyday digital tools.",
+        cert2Title: "Level C Technician: Retail Service",
+        cert2Desc: "Practical retail procedures, inventory handling, and customer service reinforced by PX Mart experience.",
+        tagCert: "National Certification",
+        eduTitle: "Education",
+        edu1Title: "University (Newly Enrolled)",
+        edu1Desc: "Entered university after building hands-on work and internship experience to broaden academic and career foundations.",
+        edu2Title: "Chung Shan Industrial & Commercial School",
+        edu2Desc: "Adapted to life and study in Taiwan over three years while completing practical training and certification exams.",
+        tagNow: "Current Stage",
+        tagGrowth: "Lifelong Learning",
+        tag3Yrs: "3 Yrs in Taiwan",
+        tagAdapt: "Cross-Cultural",
+        contactTitle: "Contact",
+        contactHeading: "Open to connecting and discussing opportunities",
+        copyEmail: "Copy Email",
+        copiedToast: "Email copied to clipboard",
+        langBtn: "中文"
+      }
+    };
+
+    let currentLang = "zh-Hant";
+    const htmlEl = document.documentElement;
+    const langBtn = document.getElementById("langBtn");
+    const themeBtn = document.getElementById("themeBtn");
+    const copyEmailBtn = document.getElementById("copyEmailBtn");
+    const emailText = document.getElementById("emailText");
+    const toast = document.getElementById("toast");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      htmlEl.lang = lang;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (i18n[lang][key] !== undefined) {
+          el.innerHTML = i18n[lang][key];
+        }
+      });
+      langBtn.textContent = i18n[lang].langBtn;
+    }
+
+    langBtn.addEventListener("click", () => {
+      applyLanguage(currentLang === "zh-Hant" ? "en" : "zh-Hant");
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      htmlEl.setAttribute("data-theme", next);
+      themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
+    });
+
+    copyEmailBtn.addEventListener("click", async () => {
+      const addr = emailText.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(addr);
+      } catch {
+        const temp = document.createElement("textarea");
+        temp.value = addr;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+      }
+      toast.textContent = i18n[currentLang].copiedToast;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    });
+  </script>
+</body>
+</html>
